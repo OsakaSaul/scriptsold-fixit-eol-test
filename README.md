@@ -1,0 +1,3 @@
+# scriptsold-fixit-eol-test
+
+A test repository for Scriptsold Fix-it upgrade pull requests (cc_tasks row 6041). It is pinned to Python 3.8, which reached end of life on 2024-10-07. Not for use.
