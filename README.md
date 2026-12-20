@@ -4,3 +4,4 @@ A test repository for Scriptsold Fix-it upgrade pull requests (cc_tasks row 6041
 
 Fix-it test push: 2026-12-20 (row 6056).
 Second test push (row 6056, tail).
+Third test push (row 6056, log line).
